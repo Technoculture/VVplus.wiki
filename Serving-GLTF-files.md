@@ -1,0 +1,14 @@
+# v1.0.0
+![vvplus](https://user-images.githubusercontent.com/33483920/188322506-2c18e7f0-3670-43ee-9c17-e78a924652b1.png)
+
+## Server Side Architecture
+- CDN: Use a content delivery network for edge caching of the files
+  - **Rationale**: We have very few files, a few of these asset files are likely to be used in every render (structure, plot assets, etc.). This means caching some of these frequently used files will benefit performance - especially given most of our requests are likely to originate from particular geographical areas (North India).
+  - CDN also allows us to serve requests using HTTP/2 and HTTP/3 (Speed)
+  - CDN also allows us to serve files with a compression header so that compressed files are transferred over the internet and decompressed on the user's browser. Given the `gltf` assets tend to be big, this seems like a reasonable addition. [**TODO**]
+- DNS: Use of a subdomain (`assets`) on the `vvplus.cc` domain
+  - **Rationale**: This is just so that changes to the underlying server architecture do not need to be updated to the codebase again and again
+- S3: It's an object storage, readily available AWS service
+- Lambda: To compress files uploaded onto the `S3` bucket
+  - Rationale: It allows our backend data team to simply upload `gltf` files instead of worrying about the compression system being used (gzip, brotli,, etc)
+  - Ideally we will use brotli as it provides upto 10x compression factor, might lead to very snappy load times despite big `gltf` assets

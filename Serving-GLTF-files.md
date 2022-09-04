@@ -12,3 +12,5 @@
 - Lambda: To compress files uploaded onto the `S3` bucket
   - Rationale: It allows our backend data team to simply upload `gltf` files instead of worrying about the compression system being used (gzip, brotli,, etc)
   - Ideally we will use brotli as it provides upto 10x compression factor, might lead to very snappy load times despite big `gltf` assets
+
+> While this approach is more so based on some common practices not related to `gltf` files in particular, here is a reference that indicated that the method is relevant to `gltf` assets or bulky `webgl` sites in general

@@ -11,6 +11,6 @@
 - S3: It's an object storage, readily available AWS service
 - Lambda: To compress files uploaded onto the `S3` bucket
   - Rationale: It allows our backend data team to simply upload `gltf` files instead of worrying about the compression system being used (gzip, brotli,, etc)
-  - Ideally we will use brotli as it provides upto 10x compression factor, might lead to very snappy load times despite big `gltf` assets
+  - Ideally, we will use `brotli` as it provides up to 10x compression factor, which might lead to very snappy load times despite big `gltf` assets
 
-> While this approach is more so based on some common practices not related to `gltf` files in particular, here is a reference that indicated that the method is relevant to `gltf` assets or bulky `webgl` sites in general
+> While this approach is more so based on some common practices not related to `gltf` files in particular, here is a [reference blog article](https://aws.amazon.com/blogs/networking-and-content-delivery/serving-compressed-webgl-websites-using-amazon-cloudfront-amazon-s3-and-aws-lambda/) that indicated that the method is relevant to `gltf` assets or bulky `webgl` sites in general

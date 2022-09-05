@@ -16,3 +16,12 @@
   - **Rationale**: `gltf` files are json files, whereas `glb`(bianry) files are binary files, this means `glb` files tend to be smaller in size
 
 > While this approach is more so based on some common practices not related to `glb` files in particular, here is a [reference blog article](https://aws.amazon.com/blogs/networking-and-content-delivery/serving-compressed-webgl-websites-using-amazon-cloudfront-amazon-s3-and-aws-lambda/) that indicated that the method is relevant to `glb` assets or bulky `webgl` sites in general
+
+### Why `glb` and why serving compressed files?
+| file | `gltf` | `glb` | gzip `glb` |
+| --- | --- | --- | --- |
+| plot | 61.7 KB | 47.4 KB | |
+| groundfloor | 560.4 KB | 435.1 KB |  |
+| firstfloor | 554.2 KB | 429.5 KB |  |
+| secondfloor | 554.2 KB | 429.5 KB | |
+| roof | 79.1 KB | 60.3 KB | |

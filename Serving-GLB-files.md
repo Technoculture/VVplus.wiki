@@ -33,6 +33,7 @@
 
 #### Compression Tools for 3D Mesh files
 - [Draco](https://www.youtube.com/watch?v=6sOgrBWjkcQ)
+- [Gltf-pipeline](https://github.com/CesiumGS/gltf-pipeline)
   > Draco Compression
   >
   > `gltf-pipeline -d -i firstfloor.gltf -o ff.glb`
@@ -44,6 +45,5 @@
 | firstfloor | 556 KB | 84 KB |
 | structure | 3.3 MB | 340 KB |
 
-- [Gltf-pipeline](https://github.com/CesiumGS/gltf-pipeline)
 - [MeshOptimizer](https://github.com/zeux/meshoptimizer) -> [gltfpack CLI](https://github.com/zeux/meshoptimizer/blob/master/gltf/README.md)
 - [gltf-Transfrom](https://github.com/donmccurdy/glTF-Transform) -> [CLI](https://gltf-transform.donmccurdy.com/cli.html)

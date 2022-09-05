@@ -29,7 +29,7 @@
 ### Using General Purpose Compression Engines is problematic ⚠️
 ???
 
-#### Compression Engines for 3D Mesh files
+#### Compression Tools for 3D Mesh files
 - [Draco](https://www.youtube.com/watch?v=6sOgrBWjkcQ)
 - [Gltf-pipeline](https://github.com/CesiumGS/gltf-pipeline)
 - [MeshOptimizer](https://github.com/zeux/meshoptimizer)

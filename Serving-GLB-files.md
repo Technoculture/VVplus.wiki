@@ -26,6 +26,8 @@
 | secondfloor | 554.2 KB | 429.5 KB | 60 KB | 10.8% |
 | roof | 79.1 KB | 60.3 KB | 53 KB | 67.0% |
 
+> 🚨 Faced errors, issues using gzipped files with babylon's built in importers.
+
 ### Using General Purpose Compression Engines is problematic ⚠️
 ???
 

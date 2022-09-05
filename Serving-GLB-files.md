@@ -18,10 +18,10 @@
 > While this approach is more so based on some common practices not related to `glb` files in particular, here is a [reference blog article](https://aws.amazon.com/blogs/networking-and-content-delivery/serving-compressed-webgl-websites-using-amazon-cloudfront-amazon-s3-and-aws-lambda/) that indicated that the method is relevant to `glb` assets or bulky `webgl` sites in general
 
 ### Why `glb` and why serving compressed files?
-| file | `gltf` | `glb` | gzip `glb` |
-| --- | --- | --- | --- |
-| plot | 61.7 KB | 47.4 KB | 43 KB |
-| groundfloor | 560.4 KB | 435.1 KB | 60 KB |
-| firstfloor | 554.2 KB | 429.5 KB | 61 KB |
-| secondfloor | 554.2 KB | 429.5 KB | 60 KB |
-| roof | 79.1 KB | 60.3 KB | 53 KB |
+| file | `gltf` | `glb` | gzip `glb` | Compression Factor |
+| --- | --- | --- | --- | --- | 
+| plot | 61.7 KB | 47.4 KB | 43 KB | 69.7% |
+| groundfloor | 560.4 KB | 435.1 KB | 60 KB | 10.7% |
+| firstfloor | 554.2 KB | 429.5 KB | 61 KB | 11.0% |
+| secondfloor | 554.2 KB | 429.5 KB | 60 KB | 10.8% |
+| roof | 79.1 KB | 60.3 KB | 53 KB | 67.0% |

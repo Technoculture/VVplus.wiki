@@ -29,7 +29,7 @@
 > 🚨 Faced errors, issues using gzipped files with babylon's built in importers.
 
 ### Using General Purpose Compression Engines is problematic ⚠️
-Found an issue discussion on BabylonJS forum regarding the slow rendering of huge .glb files and how it can be fixed. This [link](https://forum.babylonjs.com/t/long-delay-in-loading-105-mb-glb-file-in-webpage/13911) leads to the forum. The major takeaway from this discussion was using compression tools specifically built for .glb files such as Draco,gltfpack or Rapid Compact.
+Found an issue discussion on BabylonJS forum regarding the slow rendering of huge .glb files and how it can be fixed. This [link](https://forum.babylonjs.com/t/long-delay-in-loading-105-mb-glb-file-in-webpage/13911) leads to the forum. The major takeaway from this discussion was the advantage of using compression tools specifically built for .glb files such as Draco,gltfpack or Rapid Compact.
 #### Some other important points to be noticed were - 
 - The number of triangles and texture sizes might slow down the loading of files by a long shot. Minimising this number will help a lot.
 - Secondly, gzip only works on text files I think, but multiple layers of compression tend to not improve things much unless they achieve their results a different way. This leads to problem of non-applicability of general purpose compression engines for mesh files.

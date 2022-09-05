@@ -34,5 +34,5 @@
 #### Compression Tools for 3D Mesh files
 - [Draco](https://www.youtube.com/watch?v=6sOgrBWjkcQ)
 - [Gltf-pipeline](https://github.com/CesiumGS/gltf-pipeline)
-- [MeshOptimizer](https://github.com/zeux/meshoptimizer)
+- [MeshOptimizer](https://github.com/zeux/meshoptimizer) -> [gltfpack CLI](https://github.com/zeux/meshoptimizer/blob/master/gltf/README.md)
 - [gltf-Transfrom](https://github.com/donmccurdy/glTF-Transform)

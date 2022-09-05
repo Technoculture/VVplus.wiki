@@ -25,3 +25,9 @@
 | firstfloor | 554.2 KB | 429.5 KB | 61 KB | 11.0% |
 | secondfloor | 554.2 KB | 429.5 KB | 60 KB | 10.8% |
 | roof | 79.1 KB | 60.3 KB | 53 KB | 67.0% |
+
+# Using General Purpose Compression Engines is probelmatic
+???
+
+## Compression Engines for 3D Mesh files
+- [Draco](https://www.youtube.com/watch?v=6sOgrBWjkcQ)

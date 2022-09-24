@@ -1,5 +1,13 @@
 > ⚠️ This documentation is prone to go out of date over time.
 
+# API
+```mermaid
+graph LR
+
+Save[Save Button] --> |house.json| S[api.save.id]
+GA[api.house.id] --> |house.json| G[GetHouseById SSR]
+```
+
 # SQL Schema
 - [SQL Schema Design](https://drawsql.app/teams/technoculture/diagrams/vvplus)
 

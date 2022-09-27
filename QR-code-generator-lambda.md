@@ -8,10 +8,6 @@ The QR code encodes the `url` to the s3-hosted QR code image file.
 graph LR
 
 U([User]) --> | getqr/uuid | A[API Gateway]
-A --> | uuid | L
+A --> | uuid | L[AWS Lambda]
 L --> | image file | U
-
-subgraph L[AWS Lambda]
-C --> D
-end
 ```

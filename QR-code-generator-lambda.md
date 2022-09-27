@@ -7,7 +7,15 @@ The QR code encodes the `url` to the s3-hosted QR code image file.
 ```mermaid
 graph LR
 
-U([User]) --> | getqr/uuid | A[API Gateway]
-A --> | uuid | L[AWS Lambda]
-L --> | image file | U
+U([User]) ---> | getqr/uuid | A[API Gateway]
+A --> | uuid | C{Is QR already in S3?}
+
+subgraph L[AWS Lambda]
+C --> |yes| I[Respond with Image URL]
+C --> |no| G[Generate QR Image]
+G --> S[Store in S3]
+S --> I
+end
+
+I ---> | image file | U
 ```

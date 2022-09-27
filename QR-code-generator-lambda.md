@@ -24,3 +24,7 @@ end
 
 I ---> | image file | U
 ```
+
+## Important
+- Probably use this library: [qrcode](https://www.npmjs.com/package/qrcode)
+- Error correction level must be High

@@ -1,5 +1,4 @@
-# `houseqr` lambda
-
+# `houseqr` lambda [[API Endpoint](https://api.vvplus.cc/houseqr)]
 A simple `node.js` serverless service intended for the AWS lambda platform. 
 
 - The service accepts a UUID, which in practical usage signifies the unique identifier for a particular house

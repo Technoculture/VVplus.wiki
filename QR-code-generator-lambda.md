@@ -1,5 +1,5 @@
 # `houseqr` lambda 
-> [[API Endpoint](https://api.vvplus.cc/houseqr): `https://api.vvplus.cc/houseqr`]
+> [API Endpoint](https://api.vvplus.cc/houseqr): `https://api.vvplus.cc/houseqr`
 
 A simple `node.js` serverless service intended for the AWS lambda platform. 
 

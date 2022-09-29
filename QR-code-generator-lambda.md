@@ -26,5 +26,6 @@ I ---> | image file | U
 ```
 
 ## Important
+- [Building Lambdas with Turborepo using Serverless Framework](https://github.com/AnomalyInnovations/serverless-typescript-starter) (we'll see how this goes)
 - Probably use this library: [qrcode](https://www.npmjs.com/package/qrcode)
 - Error correction level must be High

@@ -39,5 +39,20 @@ The code however might keep re-rendering if not used in a useEffect hook and hen
 - Custom hooks are unusable in useEffect hook which wraps the engine and scene.
 
 2. Creating functions instead of hooks and export them to be used instead of hooks. 
+
 Disadvantages of this method
 - They might cause type errors if not assigned types properly
+
+Advantages:
+- Can be used inside hooks
+- This method doesn't create the scene using a custom hook
+- We can add other elements only when the scene is ready 
+
+Materials for reference: 
+
+- [brianzinn/create-react-app-typescript-babylonjs](https://github.com/brianzinn/create-react-app-typescript-babylonjs/tree/master/src)
+- [mpwassler/3dproductview](https://github.com/mpwassler/3dproductview/blob/master/src/Components/Scene3d.js)
+- [Iliyan-Y/RTS-Universe](https://github.com/Iliyan-Y/RTS-Universe/tree/main/Frontend/src/Game/Base)
+- [soltrinox/react-babylonjs](https://github.com/soltrinox/react-babylonjs/tree/master/src/babylonjs/components)
+- [creationspirit/multiplayer-browser-game-boilerplate](https://github.com/creationspirit/multiplayer-browser-game-boilerplate)
+- [bmcfaria/hex-hammer](https://github.com/bmcfaria/hex-hammer/tree/main/src)

@@ -3,7 +3,7 @@
 * Ant Design
 * UI Kitten
 
-### Libraries reviewed
+## Libraries reviewed
 * Native Base
 * Ant Design Mobile
 * React Native UI Library
@@ -14,6 +14,7 @@
 * TamaGUI
 * React Native Elements
 
+## Pros & Cons
 ### [Native Base](https://akveo.github.io/react-native-ui-kitten/)
 * most generic components are present
 * currently does not have date picker component

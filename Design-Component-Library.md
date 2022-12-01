@@ -15,7 +15,7 @@
 * React Native Elements
 
 ## Pros & Cons
-### [Native Base](https://akveo.github.io/react-native-ui-kitten/)
+### [Native Base](https://nativebase.io)
 * most generic components are present
 * currently does not have date picker component
 * typescript support present

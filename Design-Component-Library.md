@@ -1,7 +1,13 @@
+## Conclusion:
+* Ant Design Mobile
+  * Compatible with Native Wind, TS support provided, large user community
 ## Preferred Component  libraries:
-* Native Base
-* Ant Design
+* Native Base 
+  * Certain components are not present, built on top of React Native Aria and React Stately
+* Ant Design Mobile
+  * Certain generic components are in experimental phase
 * UI Kitten
+  * multiple generic components not present, TS support not proper
 
 ## Libraries reviewed
 * Native Base
